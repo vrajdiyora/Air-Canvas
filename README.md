@@ -106,11 +106,6 @@ The tests cover gesture classification, toolbar boundaries, canvas bounds, and s
 - **No sound:** enable sound effects in the sidebar. The app works silently if no audio device is available.
 - **Remote deployment:** this implementation opens the webcam attached to the machine running Streamlit, not a remote visitor's browser camera. Run locally for best results.
 
-## Attribution
-
-This project is adapted from [Air-Canvas by Abhi Kakadiya](https://github.com/abhi-kakadiya/Air-Canvas). The supplied source was refactored to improve portability, simplify the interface, and add tests, PNG export, and safer webcam handling.
-
-The original license was not included in the supplied files. Verify the upstream license and obtain any required permission before publicly redistributing the adapted source. Preserve any applicable notices and acknowledge original authorship.
 
 ## Future improvements
 
